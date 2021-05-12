@@ -9,7 +9,7 @@
 * [ ] for each new API field check if `static ngAcceptInputType_XXX: XXX;` needs to be added
 * [ ] commit documentation changes
 
-## Version X.X.X + publish
+## Patch X.X.X + publish
 
 * [ ] make sure you're on the `master` branch and you're ready to release
 * [ ] generate the new release (`yarn version`). This will generate a tagged release commit with changelog updates, build the library and the demo site.
