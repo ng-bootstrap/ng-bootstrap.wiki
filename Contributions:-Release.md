@@ -19,4 +19,5 @@
 * [ ] push tags to GitHub (`git push upstream --tags`)
 * [ ] push the demo site (`yarn demo:publish`)
 * [ ] close the release [milestone](https://github.com/ng-bootstrap/ng-bootstrap/milestones)
+* [ ] create a GitHub release based on the latest tag and copy/paste changelog (to be automated...)
 * [ ] let the World know!
