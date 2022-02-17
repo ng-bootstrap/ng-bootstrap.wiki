@@ -7,7 +7,7 @@ Then again, we want your contribution to be integrated as soon as possible so he
 ## General rules
 
 Please try to keep your PR as small as possible (like _really_ small). You can do the following to avoid big diffs that makes PRs hard to review and integrate:
-* send a separate PRs for separate changes (example: don't mix bug fixes with refactoring or typo fixes; have just one bug fix / feature in a PR);
+* send separate PRs for separate changes (example: don't mix bug fixes with refactoring or typo fixes; have just one bug fix / feature in a PR);
 * preserve the existing formatting so diff doesn't contain formatting changes. Don't add / remove blank lines. You can run  `gulp check-format` to check / enforce code formatting. 
 
 After sending a PR please verify that the TravisCI build is all green (we are performing many automatic checks on each diff, including tests and code formatting). 
