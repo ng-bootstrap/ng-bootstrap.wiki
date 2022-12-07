@@ -3,7 +3,7 @@
 ## Major x.0.0
 * [ ] make sure all deprecations to be removed in `x.0.0` are removed
 * [ ] check that schematics work
-* [ ] checkout and build the latest N-1.X.X demo site version, remove `versions.json` from it and add `<meta name="robots" content="noindex">` to the `index.html`
+* [ ] checkout and build the latest `N-1.X.X` demo site version, remove `versions.json` from it and add `<meta name="robots" content="noindex">` to the `index.html`
 * [ ] check in the built `N-1.X.X` demo versions in `demo/src/public/releases/N-1.x` folder and update `versions.json`
 
 
