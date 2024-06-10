@@ -1,6 +1,7 @@
 # Release
 
 ## Major x.0.0
+* [ ] run script `???`
 * [ ] make sure all deprecations to be removed in `x.0.0` are removed
 * [ ] check that schematics work
 * [ ] checkout and build the latest `N-1.X.X` demo site version, remove `versions.json` from it and add `<meta name="robots" content="noindex">` to the `index.html`
