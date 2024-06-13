@@ -1,7 +1,19 @@
 # Release
 
 ## Major x.0.0
-* [ ] run script `???`
+
+**Generate `x-1.y.z` version demo site**
+
+* [ ] checkout latest `x-1.y.z` tag
+* [ ] run `yarn install`
+* [ ] run script `yarn demo:release-snapshot`
+* [ ] checkout `master` (demo/src/public/releases/x-1.x should be there)
+* [ ] update `versions.json` with new major
+* [ ] check `yarn demo` works correctly, check stackblitzes
+* [ ] git add `/releases/x-1.x` and `versions.json`, commit on `master`
+
+**Make the release**
+
 * [ ] make sure all deprecations to be removed in `x.0.0` are removed
 * [ ] check that schematics work
 * [ ] checkout and build the latest `N-1.X.X` demo site version, remove `versions.json` from it and add `<meta name="robots" content="noindex">` to the `index.html`
