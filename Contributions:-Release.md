@@ -15,6 +15,8 @@
 **Prepare the release**
 
 * [ ] make sure all deprecations to be removed in `x.0.0` are removed
+* [ ] make sure `src/package.json` has correct peer dependencies
+* [ ] make sure `README.md` and `getting-started.page.html` are update with the latest dependencies
 * [ ] check that schematics work (don't remember how to do this locally :)
 
 ## Minor x.x.0
