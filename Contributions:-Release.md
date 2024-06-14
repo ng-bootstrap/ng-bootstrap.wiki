@@ -1,6 +1,6 @@
 # Release
 
-## Major x.0.0
+## Major x.0.0 preparation
 
 **Generate `x-1.y.z` version demo site**
 
@@ -19,12 +19,17 @@
 * [ ] make sure `README.md` and `getting-started.page.html` are update with the latest dependencies
 * [ ] check that schematics work (don't remember how to do this locally :)
 
-## Minor x.x.0
+## Minor x.x.0 preparation
+
 * [ ] go through `feat` commits and update new feature comments with `@since x.x.0` and deprecated ones with `@deprecated x.x.0 Explanation why here`
 * [ ] for each new API field check if `static ngAcceptInputType_XXX: XXX;` needs to be added
 * [ ] commit documentation changes
 
-## Patch X.X.X + publish
+## Patch X.X.X preparation
+
+nothing special should be done for a patch release
+
+## Publish
 
 * [ ] make sure you're on the `master` branch and you're ready to release
 * [ ] generate the new release (`yarn version`). This will generate a tagged release commit with changelog updates, build the library and the demo site.
