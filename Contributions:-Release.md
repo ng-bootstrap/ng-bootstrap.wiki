@@ -34,7 +34,8 @@ nothing special should be done for a patch release
 * [ ] make sure you're on the `master` branch and you're ready to release
 * [ ] generate the new release (`yarn version`) or manually. 
 * [ ] run `yarn prepare-release` that will generate changelog changes.
-* [ ] edit changelog changes, commit and add add git tag `X.X.X`
+* [ ] edit changelog changes if necessary commit `docs: release X.X.X`
+* [ ] add tag with `git tag X.X.X`
 * [ ] push to npm (`cd dist/ng-bootstrap`, `npm publish`, `cd ../..`). There is no way of NOT rewriting the `latest` tag in npm, so when publishing OLDER releases, you have to manually restore the `latest` tag with `npm dist-tags add @ng-bootstrap/ng-bootstrap@Z.Z.Z latest`
 * [ ] push `master` to GitHub (`git push upstream`)
 * [ ] push tags to GitHub (`git push upstream --tags`)
